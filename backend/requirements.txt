@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+psycopg2-binary
+pandas
+sqlalchemy
+python-dotenv
+google-generativeai
+pydantic
+tabulate
+google-cloud-bigquery
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+protobuf
